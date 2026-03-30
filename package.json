@@ -1,0 +1,18 @@
+{
+  "name": "dovmikesoul-codigo-barras-js",
+  "version": "1.0.0",
+  "description": "Biblioteca en JavaScript para generar códigos de barras (Code 39) en formato SVG.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "barcode",
+    "svg",
+    "codigo-barras",
+    "code39",
+    "javascript"
+  ],
+  "author": "DovMikeSoul",
+  "license": "MIT"
+}
